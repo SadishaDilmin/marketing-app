@@ -1,19 +1,27 @@
 import React from 'react';
 import './App.css';
-import Header from './components/Header';
-import Hero from './components/Hero';
-import Features from './components/Features';
-import Testimonials from './components/Testimonials';
-import Footer from './components/Footer';
+import Navigation from './components/Navigation';
+import HeroSection from './components/HeroSection';
+import AboutSection from './components/AboutSection';
+import ServicesSection from './components/ServicesSection';
+import PortfolioSection from './components/PortfolioSection';
+import FAQSection from './components/FAQSection';
+import TestimonialsSection from './components/TestimonialsSection';
+import ContactSection from './components/ContactSection';
+import FooterNew from './components/FooterNew';
 
 function App() {
   return (
     <div className="App">
-      <Header />
-      <Hero />
-      <Features />
-      <Testimonials />
-      <Footer />
+      <Navigation />
+      <HeroSection />
+      <AboutSection />
+      <ServicesSection />
+      <PortfolioSection />
+      <FAQSection />
+      <TestimonialsSection />
+      <ContactSection />
+      <FooterNew />
     </div>
   );
 }
